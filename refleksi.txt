@@ -1,0 +1,14 @@
+CATATAN REFLEKSI PRAKTIK PHP — PERTEMUAN 10
+
+Silakan sesuaikan dengan pengalaman praktik Anda sendiri sebelum dikumpulkan.
+
+1. Modifikasi yang dilakukan
+Saya membuat halaman profil mahasiswa dinamis menggunakan PHP. Data identitas disimpan dalam associative array, status mahasiswa ditentukan menggunakan variabel boolean dan operator ternary, sedangkan daftar mata kuliah disimpan dalam indexed array dan ditampilkan menggunakan foreach. Saya juga menambahkan fungsi sederhana untuk menampilkan salam serta CSS agar halaman lebih rapi dan responsif.
+
+2. Kendala yang ditemukan
+Contoh kendala yang mungkin dialami: halaman PHP tidak tampil ketika dibuka langsung melalui file, karena PHP harus diproses oleh server lokal.
+
+3. Solusi
+Saya menjalankan Apache melalui XAMPP, menyimpan folder proyek di dalam htdocs, lalu membuka halaman melalui alamat http://localhost/profil-mahasiswa-php/.
+
+PENTING: Ubah bagian kendala dan solusi agar sesuai dengan kendala yang benar-benar Anda alami.
